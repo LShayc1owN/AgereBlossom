@@ -1,6 +1,16 @@
 # Google research-site detail study for Research-Lab Editorial
 
-This reference learns detailed media behavior from Google Research, Google DeepMind, Google Design, and related public design documentation. It focuses on image states, crop behavior, loading stability, and interaction detail. Measurements from third-party extraction are starting points for Agere, not official Agere tokens.
+This reference learns detailed media behavior from Google Research, Google DeepMind, Google Design, and related public design documentation. It focuses on image states, crop behavior, loading stability, and interaction detail. Measurements from third-party extraction are observations for Agere, not official Agere tokens or universal requirements.
+
+## How to use the measurements
+
+Treat the observations in three levels.
+
+- **Invariant relationships** preserve readable media, stable boxes, attached captions, and clear state meaning.
+- **Strong defaults** include reserved image space, explicit focal points, local hover changes, and stable card boundaries.
+- **Starting values** include container width, gutter size, grid count, and hover scale. Adapt them to the product's existing system and the content.
+
+Before choosing a media state, ask what the user needs from the image. A research artifact may need stable comparison. A product image may need a focused reveal. A portrait may need a protected focal point. A decorative image may use motion for atmosphere. The state meaning comes before the transition value.
 
 ## Google Research
 
@@ -8,7 +18,7 @@ Learning sources: [Google Research](https://research.google/), [Research areas](
 
 Useful detail patterns
 
-- The measured layout uses a centered container around 1296px with 24px gutters and a 12-column grid.
+- The measured layout uses a centered container around 1296px with 24px gutters and a 12-column grid. Treat this as one desktop reference, not a required token set.
 - Feature cards occupy a small number of columns on desktop and collapse to the full width on smaller screens.
 - Images keep a stable frame while the surrounding text changes density.
 - Resting cards use hairlines and white space. Interaction can introduce a border or shadow change, while the resting state remains calm.
@@ -19,8 +29,10 @@ Agere translation
 - Reserve the media box before loading the asset.
 - Choose `cover` for editorial photography and `contain` for diagrams, screenshots, charts, or research artifacts.
 - Set the focal point explicitly when the crop changes across breakpoints.
-- Keep hover transforms small, around a 1.02–1.04 scale range, and keep the card boundary stable.
+- Keep hover transforms local and small. A 1.02–1.04 scale range is one useful starting range, while the card boundary and text anchors remain stable.
 - Use a placeholder that preserves the final aspect ratio. A loading effect should live inside the box rather than changing the page layout.
+
+The measured values are starting points. Preserve the media's meaning and the card's anchors when another scale or transition better fits the content.
 
 ## Google DeepMind
 
@@ -64,11 +76,11 @@ Show the complete image or artifact at the intended crop. Keep the focal point s
 
 ### Hover or preview
 
-Use one local change, such as a slight crop shift, border emphasis, label reveal, or 1.02–1.04 scale. Keep the text anchor and card boundary fixed.
+Use one local change, such as a slight crop shift, border emphasis, label reveal, or a small scale. The 1.02–1.04 range is optional. Keep the text anchor and card boundary fixed.
 
 ### Loading
 
-Reserve the final aspect ratio. Use a quiet surface, low-amplitude shimmer, or progressive reveal inside the media box. Never use a loader that changes the height of the page.
+Reserve the final aspect ratio. Use a quiet surface, low-amplitude shimmer, or progressive reveal inside the media box. Keep the loader from changing the height of the page.
 
 ### Expanded
 

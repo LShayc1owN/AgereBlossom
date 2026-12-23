@@ -34,4 +34,4 @@ Use it to learn how simple geometry and color collision can explain making and i
 
 ## Integration rule
 
-The Verge contributes editorial product behavior. WIRED contributes typographic personality and controlled deviation. MIT Technology Review contributes research framing. Vercel contributes implementation discipline. Figma contributes geometric clarity. Combine them by page job, never by stacking every trait into one page.
+The Verge contributes editorial product behavior. WIRED contributes typographic personality and controlled deviation. MIT Technology Review contributes research framing. Vercel contributes implementation discipline. Figma contributes geometric clarity. Select the parts that serve the page job instead of stacking every trait into one page.

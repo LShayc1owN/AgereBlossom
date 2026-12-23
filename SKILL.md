@@ -10,6 +10,12 @@ metadata:
 
 AgereBlossom describes how an Agere surface changes over time. It gives color, media, components, and interaction states a shared behavior so the interface feels active and expressive instead of static.
 
+## Design stance
+
+> 设计其实最需要的不是约束，而是约束之前的考虑，应该引导模型往哪个方向去想。
+
+Design guidance should lead the model toward the right questions before it gives the model fixed answers. AgereBlossom first considers what changed, what must remain stable, what the user needs to know next, and which visual property can express that change. Color, geometry, crop, and motion are chosen after that reasoning.
+
 Blossom means that a contained state can open into a more visible state. The change should be observable and purposeful. It may happen through color, scale, position, crop, opacity, shape, or a combination of these.
 
 ## Use it for
@@ -22,6 +28,35 @@ Blossom means that a contained state can open into a more visible state. The cha
 - Brand-level guidance that must work across several surfaces
 
 Use [references/research-lab-editorial-study.md](references/research-lab-editorial-study.md) when calibrating the historical learning material or explaining why the dynamic language uses themes and state changes. Use [references/adjacent-reference-study.md](references/adjacent-reference-study.md) when the surface needs editorial-media, research-publication, geometric, or implementation-discipline references. Use [references/google-research-detail-study.md](references/google-research-detail-study.md) when image loading, cropping, media states, or detailed alignment behavior needs guidance. Use [references/mode-motion.md](references/mode-motion.md) when the surface has a product marketing, showcase, documentation, or long-form research purpose. Use [references/visual-state-matrix.md](references/visual-state-matrix.md) when a surface has many interactive, system, or content states.
+
+## Think before styling
+
+Begin with design questions instead of immediately choosing a color, transition, geometry, image ratio, or duration.
+
+- What changed for the user, and how important is that change?
+- Is the state communicating availability, attention, progress, result, risk, or atmosphere?
+- What must stay readable and anchored while the state changes?
+- Which visual property best expresses the change, such as color, position, crop, scale, border, label, or motion?
+- Is the expressive treatment carrying information or only creating mood?
+- What should the user be able to do next?
+- Which reference family shares the same state or interaction problem, rather than merely a similar visual mood?
+
+Only after answering those questions should the skill choose a color role, geometry, transition, or duration. State the reasoning before the value. Explain what the value communicates and what should happen when motion, color, or the reference style is unavailable.
+
+## Flexible reference use
+
+References provide options and evidence. They do not form one combined token set.
+
+Use this thinking order when references conflict.
+
+1. Understand the user intent and the actual state or content.
+2. Identify the information that needs to change and the information that must remain stable.
+3. Check existing product, brand, platform, accessibility, responsive, and implementation context.
+4. Select the page mode and reference family that best match the state problem.
+5. Choose a default treatment and name the tradeoff.
+6. Keep alternative treatments available when the context changes.
+
+Preserve state meaning, focus, reading position, and stable layout before matching a measured value. Scale reference values with viewport, typeface, language, content length, device behavior, and existing tokens. A value is useful when it supports the reasoning behind the state change.
 
 ## What makes a surface Blossom
 
@@ -123,7 +158,7 @@ Choose dynamic intensity after identifying the page job and information density.
 | Documentation | High | Low | Focus, copy confirmation, expansion, validation, and local loading | Navigation, search, code, tables, and reading position |
 | Long-form research | High | Low to medium | Evidence reveal, chart state change, and figure emphasis | Paragraph flow, captions, and written explanation |
 
-Use a collision geometry system only when the page can support a stable resting surface. The geometric event should carry identity or information, then settle so the user can continue.
+Use a collision geometry system when it supports the page's content or state. The geometric event should carry identity or information, then settle so the user can continue.
 
 ## Motion system
 
