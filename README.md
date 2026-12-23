@@ -16,15 +16,31 @@ AgereBlossom 会先让模型理解用户看到了什么状态变化、什么信�
 
 ## 安装与使用
 
-在目标项目目录运行。下方以 Cursor 为例，使用 Claude Code 时指定 `--agent claude-code`，使用 Codex 时指定 `--agent codex`。 [Skills CLI 文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+AgereBlossom 遵循 [Agent Skills 规范](https://agentskills.io/specification)。在要使用它的项目目录运行下面的命令。`-a` 后可以填写一个或多个 Agent ID，完整的目录对照见 [AgereSkills 安装指南](https://github.com/LShayc1owN/AgereSkills#安装)。
 
-```bash
-npx skills add LShayc1owN/AgereBlossom --skill agere-blossom --agent cursor
+```sh
+npx skills add LShayc1owN/AgereBlossom --skill agere-blossom -a cursor -a claude-code -a codex
 ```
 
-手动安装时，将 Skill 文件放到客户端的发现目录下，保留 `SKILL.md`、`references/` 和 `agents/`。例如 Cursor 使用项目的 `.cursor/skills/agere-blossom/`，Claude Code 使用 `.claude/skills/agere-blossom/`，Codex 使用 `.agents/skills/agere-blossom/`。其他客户端及用户级目录见 [AgereSkills 安装指南](https://github.com/LShayc1owN/AgereSkills#安装)。
+安装到用户目录时加入 `-g`。通过 Git 共享项目时加入 `--copy`，将文件复制到客户端目录。
 
-在 Codex 中用 `$agere-blossom`，在 Claude Code 中用 `/agere-blossom`。其他客户端可以从技能列表选择，或在提示词里明确指定技能名称。
+```sh
+npx skills add LShayc1owN/AgereBlossom --skill agere-blossom -g -a cursor -a claude-code -a codex
+```
+
+手动安装时，把完整的 `agere-blossom` 文件夹复制到客户端对应的目录，保留 `SKILL.md`、`references/`、`agents/` 和 `LICENSE`。
+
+| Agent | Agent ID | 项目内技能目录 | 用户级技能目录 |
+| --- | --- | --- | --- |
+| [Cursor](https://cursor.com/docs/context/skills) | `cursor` | `.cursor/skills/` | `~/.cursor/skills/` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `claude-code` | `.claude/skills/` | `~/.claude/skills/` |
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | `codex` | `.agents/skills/` | `~/.agents/skills/` |
+| [GitHub Copilot / VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `github-copilot` | `.github/skills/` | `~/.copilot/skills/` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `gemini-cli` | `.gemini/skills/` | `~/.gemini/skills/` |
+| [OpenCode](https://opencode.ai/docs/skills/) | `opencode` | `.opencode/skills/` | `~/.config/opencode/skills/` |
+| [Cline](https://docs.cline.bot/customization/skills) | `cline` | `.cline/skills/` | `~/.cline/skills/` |
+
+安装后刷新客户端的 Skills 列表，或新开一个会话。可以运行 `npx skills ls -a cursor -a claude-code -a codex` 检查安装结果。在 Codex 中输入 `$agere-blossom`，在 Claude Code 中输入 `/agere-blossom`。
 
 ```text
 用 AgereBlossom 设计这个上传面板的待上传、上传中、成功和失败状态。动效跟随实际进度，并提供减少动态效果时的静态版本。
@@ -43,7 +59,43 @@ Research-Lab Editorial 是 Agere 为这套风格取的名字。研究笔记以�
 - [界面状态与反馈矩阵](references/visual-state-matrix.md)
 - [相邻学习样本研究](references/adjacent-reference-study.md)
 - [Google 研究网站细节研究](references/google-research-detail-study.md)
+- [字体选择与字体设计研究](references/typography-study.md)
 - [Agere 官方 Skills 列表](https://github.com/LShayc1owN/AgereSkills)
+
+## 参考来源
+
+本仓库的研究笔记显式使用过以下网站和公开资料。它们用于提炼主题色、媒体处理、视觉状态、交互反馈、响应式行为和设计系统判断。使用本 Skill 时应采用项目自身的品牌标识、配色和视觉素材。
+
+- [Vox Media relaunch notes](https://medium.com/vox-media-product-team/if-were-going-to-relaunch-the-verge-we-might-as-well-reinvent-the-whole-media-stack-d523ace2c3b1)
+- [The Verge relaunch announcement](https://hesam.pages.dev/2022/9/13/23349876/the-verge-website-redesign-new-newsfeed-blogs-logo)
+- [Vox design-system case study](https://allypalanzi.com/work/verge.html)
+- [WIRED site redesign notes](https://www.wired.com/2015/03/our-new-site/)
+- [WIRED type project](https://www.abbrprojects.com/projects/wired)
+- [WIRED editorial design notes](https://www.wired.com/story/why-wiredcom-looks-different-today/)
+- [Pentagram MIT Technology Review identity and editorial design](https://www.pentagram.com/work/mit-technology-review?rel=discipline&rel-id=1)
+- [MIT Technology Review homepage redesign case study](https://delaney.design/mit-tech-review/)
+- [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines)
+- [Figma design-system material](https://static.figma.com/uploads/b45ca996363483a82c3ab9ef6e3bcf072ade549c#page=1)
+- [Google Research](https://research.google/)
+- [Google Research research areas](https://www.research.google/research-areas/)
+- [Google Research measured layout study](https://www.designmdpro.app/websites/google-research)
+- [Google DeepMind research](https://deepmind.google/research/)
+- [Google DeepMind publications](https://deepmind.google/research/publications/)
+- [Google DeepMind projects](https://deepmind.google/research/projects/)
+- [Google Design](https://design.google/about)
+- [Google Research brand event case study](https://jjmdjr.com/google-research-brandevent/)
+- [OpenAI 2022 homepage archive](https://web.archive.org/web/20220914190303/https://openai.com/)
+- [OpenAI brand guidelines PDF](https://archive.area17.com/directory/2023_openai/36_brand-guidelines-OLD-2022.pdf)
+- [OpenAI brand-guidelines deck summary](https://pano.vasa.works/item/slide-decks/openai-brand-guidelines)
+- [OpenAI June 2023 homepage archive](https://web.archive.org/web/20230615185155id_/https://openai.com/)
+- [2022 ChatGPT announcement design retrospective](https://static1.squarespace.com/static/650b6c745cc1f834355aa0bb/t/6532d5ba15425c49be0d6d47/1697830371176/Stop%2Bthe%2BPresses%2B-%2BWhat%2Bis%2BYour%2BAI%2BStrategy%2B%28Steve%2BMetcalf%2C%2BIMAGINE%2BAI%2BLIVE%29%2BPrinted.pdf#page=5)
+- [OpenAI 2022 news index](https://openai.com/news/?tags=2022)
+- [OpenAI January 2020 homepage archive](https://web.archive.org/web/20200102111537/https://openai.com/)
+- [OpenAI January 2020 Resources archive](https://web.archive.org/web/20200102130504/https://openai.com/resources/)
+- [OpenAI January 2020 About archive](https://web.archive.org/web/20200111090737/https://openai.com/about/)
+- [DALL·E 2 product page archive](https://web.archive.org/web/20220914155501/https://openai.com/dall-e-2/)
+- [Area Technology AI identity exploration](https://www.area.tech/openai)
+- [Play Studio OpenAI DevDay design system](https://play.studio/work/open-ai-dev)
 
 ## 许可
 
