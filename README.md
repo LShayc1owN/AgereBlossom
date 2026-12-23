@@ -48,6 +48,20 @@ npx skills add LShayc1owN/AgereBlossom --skill agere-blossom -g -a cursor -a cla
 
 同时处理构图与交互时，用 Boom 定好页面层级、网格和阅读顺序，再让 Blossom 在这个布局里呈现色彩变化、状态转换和操作反馈。 [AgereBoom](https://github.com/LShayc1owN/AgereBoom)
 
+### 更新
+
+通过 Skills CLI 从 GitHub 安装后，按安装范围执行更新。项目级命令在原项目目录运行。需要先查看是否有新版时，把 `update` 换成 `check`。 [Skills CLI 更新文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update)
+
+```sh
+# 项目级安装
+npx skills update -p agere-blossom
+
+# 用户级安装
+npx skills update -g agere-blossom
+```
+
+手动安装时，重新下载仓库源码，用新的完整 `agere-blossom` 目录替换原目录。从本地路径用 CLI 安装时，先更新该路径下的源码，再运行原来的 `skills add` 命令。更新后如果会话仍在使用旧内容，重新开启会话。
+
 ## 风格来源
 
 Research-Lab Editorial 是 Agere 为这套风格取的名字。研究笔记以早期 AI 研究机构的公开网页和设计案例为学习材料，早期 OpenAI 公开网页是其中一组样本。Blossom 从这些材料中提炼主题色、几何变化和媒体过渡的用法，再用项目自身的配色和视觉素材表达实际的界面状态。 [Research-Lab Editorial 视觉档案研究](references/research-lab-editorial-study.md)
