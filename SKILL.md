@@ -21,7 +21,7 @@ Blossom means that a contained state can open into a more visible state. The cha
 - Responsive behavior that changes when the viewport or user input changes
 - Brand-level guidance that must work across several surfaces
 
-Use [references/research-lab-editorial-study.md](references/research-lab-editorial-study.md) when calibrating the historical influence or explaining why the dynamic language uses themes and state changes. Use [references/mode-motion.md](references/mode-motion.md) when the surface has a product marketing, showcase, documentation, or long-form research purpose. Use [references/visual-state-matrix.md](references/visual-state-matrix.md) when a surface has many interactive, system, or content states.
+Use [references/research-lab-editorial-study.md](references/research-lab-editorial-study.md) when calibrating the historical learning material or explaining why the dynamic language uses themes and state changes. Use [references/adjacent-reference-study.md](references/adjacent-reference-study.md) when the surface needs editorial-media, research-publication, geometric, or implementation-discipline references. Use [references/google-research-detail-study.md](references/google-research-detail-study.md) when image loading, cropping, media states, or detailed alignment behavior needs guidance. Use [references/mode-motion.md](references/mode-motion.md) when the surface has a product marketing, showcase, documentation, or long-form research purpose. Use [references/visual-state-matrix.md](references/visual-state-matrix.md) when a surface has many interactive, system, or content states.
 
 ## What makes a surface Blossom
 

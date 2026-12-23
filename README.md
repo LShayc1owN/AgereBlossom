@@ -10,10 +10,18 @@ AgereBlossom 是 Agere **Research-Lab Editorial**（研究实验室编辑风格�
 
 ## 安装与使用
 
-将仓库内容放到项目的 `.agents/skills/agere-blossom/`，或放到 `~/.agents/skills/agere-blossom/` 供本机各项目使用。目录应直接包含 `SKILL.md`，并保留 `references/` 和 `agents/`。在 Codex 中输入 `$agere-blossom` 调用。 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+在目标项目目录运行。下方以 Cursor 为例，使用 Claude Code 时指定 `--agent claude-code`，使用 Codex 时指定 `--agent codex`。 [Skills CLI 文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+
+```bash
+npx skills add LShayc1owN/AgereBlossom --skill agere-blossom --agent cursor
+```
+
+手动安装时，将 Skill 文件放到客户端的发现目录下，保留 `SKILL.md`、`references/` 和 `agents/`。例如 Cursor 使用项目的 `.cursor/skills/agere-blossom/`，Claude Code 使用 `.claude/skills/agere-blossom/`，Codex 使用 `.agents/skills/agere-blossom/`。其他客户端及用户级目录见 [AgereSkills 安装指南](https://github.com/LShayc1owN/AgereSkills#安装)。
+
+在 Codex 中用 `$agere-blossom`，在 Claude Code 中用 `/agere-blossom`。其他客户端可以从技能列表选择，或在提示词里明确指定技能名称。
 
 ```text
-用 $agere-blossom 设计这个上传面板的待上传、上传中、成功和失败状态。动效跟随实际进度，并提供减少动态效果时的静态版本。
+用 AgereBlossom 设计这个上传面板的待上传、上传中、成功和失败状态。动效跟随实际进度，并提供减少动态效果时的静态版本。
 ```
 
 同时处理构图与交互时，用 Boom 定好页面层级、网格和阅读顺序，再让 Blossom 在这个布局里呈现色彩变化、状态转换和操作反馈。 [AgereBoom](https://github.com/LShayc1owN/AgereBoom)
@@ -27,6 +35,8 @@ Research-Lab Editorial 是 Agere 为这套风格取的名字。研究笔记以�
 - [Skill 完整说明](SKILL.md)
 - [不同页面类型的动效用法](references/mode-motion.md)
 - [界面状态与反馈矩阵](references/visual-state-matrix.md)
+- [相邻学习样本研究](references/adjacent-reference-study.md)
+- [Google 研究网站细节研究](references/google-research-detail-study.md)
 - [Agere 官方 Skills 列表](https://github.com/LShayc1owN/AgereSkills)
 
 ## 许可
