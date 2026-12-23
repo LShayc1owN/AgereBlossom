@@ -1,0 +1,7 @@
+interface:
+  display_name: "AgereBlossom"
+  short_description: "Give Agere interfaces a bold dynamic language"
+  brand_color: "#FF5C35"
+  default_prompt: "Use $agere-blossom to give this interface a vivid Agere design language with purposeful motion and clear interactive states."
+policy:
+  allow_implicit_invocation: true
